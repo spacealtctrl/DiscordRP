@@ -1,8 +1,8 @@
 [versions]
 agp = "9.5.3"
 kotlin = "2.4.21"
-app-version-name = "1.6.3"
-app-version-code = "1006003"
+app-version-name = "1.6.4"
+app-version-code = "1006004"
 
 activity-compose = "1.13.0"
 appcompat = "1.8.0"
